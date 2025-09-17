@@ -1,0 +1,21 @@
+# Requirements for GNN Node Classification
+# ======================================
+
+# Core PyTorch and PyTorch Geometric
+torch>=2.0.0
+torch-geometric>=2.3.0
+
+# Data processing and visualization
+numpy>=1.21.0
+matplotlib>=3.5.0
+scikit-learn>=1.1.0
+
+# Optional: For better performance
+# torch-scatter>=2.1.0
+# torch-sparse>=0.6.17
+# torch-cluster>=1.6.0
+# torch-spline-conv>=1.2.1
+
+# Development and testing (optional)
+# pytest>=7.0.0
+# jupyter>=1.0.0
